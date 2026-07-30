@@ -1,0 +1,8 @@
+# Runtime state and secrets are never committed to this mirror.
+sites/*/sqlconf.php
+sites/*/documents/
+vendor/
+node_modules/
+public/assets/
+*.log
+cache/
